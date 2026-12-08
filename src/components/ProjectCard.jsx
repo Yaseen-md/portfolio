@@ -23,7 +23,7 @@ const ProjectCard = ({ project, lead = false, onNavigate }) => {
       {/* Diagram / Visual Frame */}
       <div
         className={cn(
-          'relative border-subtle bg-base overflow-hidden',
+          'relative border-subtle bg-canvas overflow-hidden',
           lead
             ? 'lg:col-span-7 border-b lg:border-b-0 lg:border-r min-h-[220px] lg:min-h-[300px]'
             : 'border-b aspect-[16/10]'

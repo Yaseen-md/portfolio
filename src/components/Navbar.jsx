@@ -45,8 +45,8 @@ const Navbar = ({ activeSection, isHome, onNavigate }) => {
       className={cn(
         'sticky top-0 z-40 w-full transition-[background-color,border-color] duration-base ease-standard',
         isScrolled || mobileOpen
-          ? 'bg-base/95 border-b border-subtle backdrop-blur-sm'
-          : 'bg-base/80 border-b border-transparent'
+          ? 'bg-canvas/95 border-b border-subtle backdrop-blur-sm'
+          : 'bg-canvas/80 border-b border-transparent'
       )}
     >
       <div className="max-w-content mx-auto px-5 sm:px-8 lg:px-10 h-16 flex items-center justify-between gap-4">
@@ -124,7 +124,7 @@ const Navbar = ({ activeSection, isHome, onNavigate }) => {
         )}
       >
         <div className="overflow-hidden">
-          <nav aria-label="Mobile navigation" className="bg-base px-5 py-4">
+          <nav aria-label="Mobile navigation" className="bg-canvas px-5 py-4">
             <div className="flex flex-col space-y-1">
               {navLinks.map((link) => {
                 const isActive = isHome && activeSection === link.section;

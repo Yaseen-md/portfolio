@@ -57,12 +57,12 @@ const App = () => {
 
   return (
     <MotionProvider>
-      <div className="min-h-screen flex flex-col bg-base text-ink">
+      <div className="min-h-screen flex flex-col bg-canvas text-ink">
         <SectionProgress />
 
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-md focus:bg-accent focus:text-base focus:text-sm focus:font-medium"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-md focus:bg-accent focus:text-canvas focus:text-sm focus:font-medium"
         >
           Skip to main content
         </a>

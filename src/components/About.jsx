@@ -124,7 +124,7 @@ const About = () => {
                 const Icon = pillar.icon;
                 return (
                   <Reveal key={pillar.key} delay={idx * 90} className="relative flex flex-col">
-                    <GlowCard className="group flex-1 rounded-lg border border-subtle bg-base/90 p-5 transition-[border-color,background-color,transform] duration-base ease-standard hover:-translate-y-0.5 hover:border-accent/60 hover:bg-elevated/60">
+                    <GlowCard className="group flex-1 rounded-lg border border-subtle bg-canvas/90 p-5 transition-[border-color,background-color,transform] duration-base ease-standard hover:-translate-y-0.5 hover:border-accent/60 hover:bg-elevated/60">
                       <div className="relative z-10 flex items-start justify-between gap-3 mb-3">
                         <span className="inline-flex items-center justify-center w-9 h-9 rounded-md border border-subtle bg-surface text-accent transition-colors duration-fast group-hover:border-accent/50 group-hover:bg-accent/10">
                           <Icon className="w-4 h-4" aria-hidden="true" />

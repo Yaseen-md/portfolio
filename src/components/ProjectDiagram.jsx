@@ -154,7 +154,7 @@ const ProjectDiagram = ({ type, compact = false }) => {
     <div
       ref={ref}
       className={cn(
-        'relative w-full h-full bg-base flex flex-col justify-between p-4 sm:p-5 select-none',
+        'relative w-full h-full bg-canvas flex flex-col justify-between p-4 sm:p-5 select-none',
         isVisible && 'diagram-active',
         isPaused && 'diagram-paused'
       )}

@@ -24,7 +24,7 @@ module.exports = {
         ],
       },
       colors: {
-        base: 'rgb(var(--bg-base) / <alpha-value>)',
+        canvas: 'rgb(var(--bg-canvas) / <alpha-value>)',
         surface: 'rgb(var(--bg-surface) / <alpha-value>)',
         elevated: 'rgb(var(--bg-elevated) / <alpha-value>)',
         subtle: 'rgb(var(--border-subtle) / <alpha-value>)',
